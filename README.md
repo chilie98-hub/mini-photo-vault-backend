@@ -1,0 +1,31 @@
+# Mini Photo Vault Backend
+
+Minimal Express + MongoDB API for storing photo metadata and serving gallery results.
+
+## Setup
+
+1. Copy `.env.example` to `.env`
+2. Set your MongoDB Atlas connection string
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the server:
+
+```bash
+npm run dev
+```
+
+## Environment
+
+- `PORT`
+- `MONGODB_URI`
+- `CORS_ORIGIN`
+
+## API
+
+- `POST /api/images`
+- `GET /api/images`
+- `GET /health`
